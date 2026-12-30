@@ -70,7 +70,7 @@ que ayudan a equipos de QA completos a trabajar mejor.
 |---|---|
 | 🧪 [**SDET-ISTQB**](https://github.com/ArgTincho89/SDET-ISTQB) | Skill de IA para agentes: un ingeniero de QA con conocimiento ISTQB, portable entre herramientas. |
 | 🪖 [**QArmy**](https://github.com/ArgTincho89/QArmy) | Catálogo de 30 agentes de QA para Claude Code: diseño y ejecución de tests, automatización, riesgo, seguridad y estrategia de calidad. |
-| 🤖 [**multi-agent-framework**](https://github.com/ArgTincho89/multi-agent-framework) | Equipo de agentes orquestados (orquestador, UX, frontend, backend, DevOps y QA) con un gate de QA obligatorio antes de cada commit. |
+| 🤖 [**multi-agent-framework**](https://github.com/ArgTincho89/multi-agent-framework) | Equipo de agentes orquestados (orquestador, UX, UI, frontend, backend, DevOps y QA) con un gate de QA obligatorio antes de cada commit. |
 | 🏅 [**agent-quality-auditor**](https://github.com/ArgTincho89/agent-quality-auditor) | Auditoría y certificación de calidad de agentes de IA: perfila el riesgo, decide qué probar y emite un reporte con evidencias y veredicto. |
 | 🔮 [**CodeOracle**](https://github.com/ArgTincho89/CodeOracle) | Inteligencia de calidad local: grafo de dependencias, riesgo por commit y seguimiento de cambios. |
 | 👁️ [**Visual-Regression-Testing**](https://github.com/ArgTincho89/Visual-Regression-Testing) | Regresión visual con Playwright y pixelmatch: captura, compara y reporta cambios de UI. |
