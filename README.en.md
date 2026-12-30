@@ -70,7 +70,7 @@ that help entire QA teams work better.
 |---|---|
 | 🧪 [**SDET-ISTQB**](https://github.com/ArgTincho89/SDET-ISTQB) | AI agent skill: a QA engineer with ISTQB knowledge, portable across tools. |
 | 🪖 [**QArmy**](https://github.com/ArgTincho89/QArmy) | Catalog of 30 QA agents for Claude Code: test design and execution, automation, risk, security and quality strategy. |
-| 🤖 [**multi-agent-framework**](https://github.com/ArgTincho89/multi-agent-framework) | Orchestrated agent team (UX, frontend, backend, DevOps) with a mandatory QA gate before every commit. |
+| 🤖 [**multi-agent-framework**](https://github.com/ArgTincho89/multi-agent-framework) | Orchestrated agent team (orchestrator, UX, frontend, backend, DevOps and QA) with a mandatory QA gate before every commit. |
 | 🏅 [**agent-quality-auditor**](https://github.com/ArgTincho89/agent-quality-auditor) | Quality audit and certification for AI agents: profiles the risk, decides what to test and issues a report with evidence and a verdict. |
 | 🔮 [**CodeOracle**](https://github.com/ArgTincho89/CodeOracle) | Local-first quality intelligence: dependency graph, per-commit risk and change tracking. |
 | 👁️ [**Visual-Regression-Testing**](https://github.com/ArgTincho89/Visual-Regression-Testing) | Visual regression with Playwright and pixelmatch: capture, diff and report UI changes. |
