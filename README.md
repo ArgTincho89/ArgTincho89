@@ -69,9 +69,12 @@ que ayudan a equipos de QA completos a trabajar mejor.
 | Proyecto | Qué es |
 |---|---|
 | 🧪 [**SDET-ISTQB**](https://github.com/ArgTincho89/SDET-ISTQB) | Skill de IA para agentes: un ingeniero de QA con conocimiento ISTQB, portable entre herramientas. |
+| 🪖 [**QArmy**](https://github.com/ArgTincho89/QArmy) | Catálogo de 30 agentes de QA para Claude Code: diseño y ejecución de tests, automatización, riesgo, seguridad y estrategia de calidad. |
 | 🤖 [**multi-agent-framework**](https://github.com/ArgTincho89/multi-agent-framework) | Equipo de agentes orquestados (UX, frontend, backend, DevOps) con un gate de QA obligatorio antes de cada commit. |
+| 🏅 [**agent-quality-auditor**](https://github.com/ArgTincho89/agent-quality-auditor) | Auditoría y certificación de calidad de agentes de IA: perfila el riesgo, decide qué probar y emite un reporte con evidencias y veredicto. |
 | 🔮 [**CodeOracle**](https://github.com/ArgTincho89/CodeOracle) | Inteligencia de calidad local: grafo de dependencias, riesgo por commit y seguimiento de cambios. |
 | 👁️ [**Visual-Regression-Testing**](https://github.com/ArgTincho89/Visual-Regression-Testing) | Regresión visual con Playwright y pixelmatch: captura, compara y reporta cambios de UI. |
+| ♿ [**accessibility-scout**](https://github.com/ArgTincho89/accessibility-scout) | Crawler que mapea un sitio e inventaría sus componentes por URL, como reconocimiento previo para una auditoría de accesibilidad. |
 | 💸 [**Patesystem**](https://github.com/ArgTincho89/Patesystem) | PWA de finanzas personales con tests unitarios y E2E, hooks de Husky y despliegue continuo. |
 | 🧹 [**CleanCave**](https://github.com/ArgTincho89/CleanCave) | App de reparto justo de tareas del hogar, con Docker y despliegue continuo en Fly.io. |
 

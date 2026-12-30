@@ -69,9 +69,12 @@ that help entire QA teams work better.
 | Project | What it is |
 |---|---|
 | 🧪 [**SDET-ISTQB**](https://github.com/ArgTincho89/SDET-ISTQB) | AI agent skill: a QA engineer with ISTQB knowledge, portable across tools. |
+| 🪖 [**QArmy**](https://github.com/ArgTincho89/QArmy) | Catalog of 30 QA agents for Claude Code: test design and execution, automation, risk, security and quality strategy. |
 | 🤖 [**multi-agent-framework**](https://github.com/ArgTincho89/multi-agent-framework) | Orchestrated agent team (UX, frontend, backend, DevOps) with a mandatory QA gate before every commit. |
+| 🏅 [**agent-quality-auditor**](https://github.com/ArgTincho89/agent-quality-auditor) | Quality audit and certification for AI agents: profiles the risk, decides what to test and issues a report with evidence and a verdict. |
 | 🔮 [**CodeOracle**](https://github.com/ArgTincho89/CodeOracle) | Local-first quality intelligence: dependency graph, per-commit risk and change tracking. |
 | 👁️ [**Visual-Regression-Testing**](https://github.com/ArgTincho89/Visual-Regression-Testing) | Visual regression with Playwright and pixelmatch: capture, diff and report UI changes. |
+| ♿ [**accessibility-scout**](https://github.com/ArgTincho89/accessibility-scout) | Crawler that maps a site and inventories its components per URL, as reconnaissance for an accessibility audit. |
 | 💸 [**Patesystem**](https://github.com/ArgTincho89/Patesystem) | Personal finance PWA with unit and E2E tests, Husky hooks and continuous deployment. |
 | 🧹 [**CleanCave**](https://github.com/ArgTincho89/CleanCave) | Fair household chore rotation app, with Docker and continuous deployment to Fly.io. |
 
